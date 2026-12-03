@@ -1,6 +1,6 @@
 {
  "user": "pyapril15",
- "repos": 42,
+ "repos": 43,
  "stars": 15,
  "followers": 3,
  "languages": 8,
@@ -28,6 +28,12 @@
  ],
  "recent": [
   {
+   "name": "shrink",
+   "desc": null,
+   "lang": "Python",
+   "stars": 0
+  },
+  {
    "name": "praveenyadav",
    "desc": null,
    "lang": "TypeScript",
@@ -50,13 +56,7 @@
    "desc": null,
    "lang": "Python",
    "stars": 0
-  },
-  {
-   "name": "DSA-in-python",
-   "desc": null,
-   "lang": null,
-   "stars": 0
   }
  ],
- "asof": "2026-12-02"
+ "asof": "2026-12-03"
 }
