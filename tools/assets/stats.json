@@ -1,9 +1,9 @@
 {
  "user": "pyapril15",
- "repos": 43,
+ "repos": 23,
  "stars": 15,
  "followers": 3,
- "languages": 8,
+ "languages": 4,
  "top": [
   [
    "Dictionary",
@@ -14,15 +14,15 @@
    2
   ],
   [
-   "QRCodeGenerator",
-   2
+   "brightpath-nextjs-main",
+   1
   ],
   [
-   "tms",
-   2
+   "coin-nextjs-tailwind-main",
+   1
   ],
   [
-   "bmi_calculator",
+   "guvi-hcl-internship-project-1",
    1
   ]
  ],
@@ -31,13 +31,13 @@
    "name": "shrink",
    "desc": null,
    "lang": "Python",
-   "stars": 0
+   "stars": 1
   },
   {
    "name": "praveenyadav",
    "desc": null,
    "lang": "TypeScript",
-   "stars": 0
+   "stars": 1
   },
   {
    "name": "titanic-machine-learning-from-disaster",
@@ -52,10 +52,10 @@
    "stars": 0
   },
   {
-   "name": "shortly",
-   "desc": null,
-   "lang": "Python",
-   "stars": 0
+   "name": "coin-nextjs-tailwind-main",
+   "desc": "A starter Next.js project built with TypeScript + Tailwind CSS, bootstrapped using Create Next App. It\u2019s set up for Vercel deployment, includes basic configuration files, and serves as a template foundation for building modern web apps.",
+   "lang": "TypeScript",
+   "stars": 1
   }
  ],
  "asof": "2026-12-09"
