@@ -1,6 +1,6 @@
 {
  "user": "pyapril15",
- "repos": 23,
+ "repos": 24,
  "stars": 15,
  "followers": 3,
  "languages": 4,
@@ -28,6 +28,12 @@
  ],
  "recent": [
   {
+   "name": "sql-server-learning",
+   "desc": "A comprehensive, chapter-wise SQL Server learning repository covering SQL fundamentals, database design, queries, joins, subqueries, functions, stored procedures, transactions, indexing, optimization and advanced SQL concepts. Includes practical examples, exercises and solutions using Microsoft Azure SQL Database.",
+   "lang": null,
+   "stars": 0
+  },
+  {
    "name": "shrink",
    "desc": null,
    "lang": "Python",
@@ -50,12 +56,6 @@
    "desc": null,
    "lang": null,
    "stars": 0
-  },
-  {
-   "name": "coin-nextjs-tailwind-main",
-   "desc": "A starter Next.js project built with TypeScript + Tailwind CSS, bootstrapped using Create Next App. It\u2019s set up for Vercel deployment, includes basic configuration files, and serves as a template foundation for building modern web apps.",
-   "lang": "TypeScript",
-   "stars": 1
   }
  ],
  "asof": "2026-12-17"
