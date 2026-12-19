@@ -1,7 +1,7 @@
 {
  "user": "pyapril15",
- "repos": 24,
- "stars": 15,
+ "repos": 23,
+ "stars": 14,
  "followers": 4,
  "languages": 4,
  "top": [
@@ -40,12 +40,6 @@
    "stars": 1
   },
   {
-   "name": "praveenyadav",
-   "desc": null,
-   "lang": "TypeScript",
-   "stars": 1
-  },
-  {
    "name": "titanic-machine-learning-from-disaster",
    "desc": null,
    "lang": "Jupyter Notebook",
@@ -56,6 +50,12 @@
    "desc": null,
    "lang": null,
    "stars": 0
+  },
+  {
+   "name": "coin-nextjs-tailwind-main",
+   "desc": "A starter Next.js project built with TypeScript + Tailwind CSS, bootstrapped using Create Next App. It\u2019s set up for Vercel deployment, includes basic configuration files, and serves as a template foundation for building modern web apps.",
+   "lang": "TypeScript",
+   "stars": 1
   }
  ],
  "asof": "2026-12-19"
