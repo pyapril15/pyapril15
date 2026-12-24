@@ -1,9 +1,9 @@
 {
  "user": "pyapril15",
- "repos": 23,
- "stars": 14,
+ "repos": 22,
+ "stars": 12,
  "followers": 4,
- "languages": 4,
+ "languages": 5,
  "top": [
   [
    "Dictionary",
@@ -28,16 +28,16 @@
  ],
  "recent": [
   {
+   "name": "shrink-frontend",
+   "desc": null,
+   "lang": "JavaScript",
+   "stars": 0
+  },
+  {
    "name": "sql-server-learning",
    "desc": "A comprehensive, chapter-wise SQL Server learning repository covering SQL fundamentals, database design, queries, joins, subqueries, functions, stored procedures, transactions, indexing, optimization and advanced SQL concepts. Includes practical examples, exercises and solutions using Microsoft Azure SQL Database.",
    "lang": null,
    "stars": 0
-  },
-  {
-   "name": "shrink",
-   "desc": null,
-   "lang": "Python",
-   "stars": 1
   },
   {
    "name": "titanic-machine-learning-from-disaster",
