@@ -1,9 +1,9 @@
 {
  "user": "pyapril15",
  "repos": 22,
- "stars": 12,
+ "stars": 13,
  "followers": 4,
- "languages": 5,
+ "languages": 4,
  "top": [
   [
    "Dictionary",
@@ -29,9 +29,9 @@
  "recent": [
   {
    "name": "shrink-frontend",
-   "desc": null,
-   "lang": "JavaScript",
-   "stars": 0
+   "desc": "Modern, modular URL shrink & privacy-first click analytics frontend built with Next.js 16, TypeScript, Tailwind CSS v4, Zod, Framer Motion, and Supabase Auth.",
+   "lang": "TypeScript",
+   "stars": 1
   },
   {
    "name": "sql-server-learning",
