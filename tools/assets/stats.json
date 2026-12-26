@@ -1,7 +1,7 @@
 {
  "user": "pyapril15",
- "repos": 22,
- "stars": 13,
+ "repos": 24,
+ "stars": 15,
  "followers": 4,
  "languages": 4,
  "top": [
@@ -34,6 +34,18 @@
    "stars": 1
   },
   {
+   "name": "portfolio.praveenyadav",
+   "desc": "Public developer portfolio (portfolio.praveenyadav.in) built with Next.js App Router, TypeScript, Tailwind CSS, Supabase (realtime sync), and Upstash Redis caching. Features a schema-driven Zod architecture, 5-state UI contract, and zero-auth design.",
+   "lang": "TypeScript",
+   "stars": 1
+  },
+  {
+   "name": "praveenyadav",
+   "desc": "Personal hub for praveenyadav.in built with Next.js 16, TypeScript, Tailwind CSS, Supabase, and Upstash Redis \u2014 featuring SEO optimization, cached queries, rate-limited APIs, and a modular single-responsibility architecture.",
+   "lang": "TypeScript",
+   "stars": 1
+  },
+  {
    "name": "sql-server-learning",
    "desc": "A comprehensive, chapter-wise SQL Server learning repository covering SQL fundamentals, database design, queries, joins, subqueries, functions, stored procedures, transactions, indexing, optimization and advanced SQL concepts. Includes practical examples, exercises and solutions using Microsoft Azure SQL Database.",
    "lang": null,
@@ -44,18 +56,6 @@
    "desc": null,
    "lang": "Jupyter Notebook",
    "stars": 0
-  },
-  {
-   "name": "sql_server",
-   "desc": null,
-   "lang": null,
-   "stars": 0
-  },
-  {
-   "name": "coin-nextjs-tailwind-main",
-   "desc": "A starter Next.js project built with TypeScript + Tailwind CSS, bootstrapped using Create Next App. It\u2019s set up for Vercel deployment, includes basic configuration files, and serves as a template foundation for building modern web apps.",
-   "lang": "TypeScript",
-   "stars": 1
   }
  ],
  "asof": "2026-12-26"
